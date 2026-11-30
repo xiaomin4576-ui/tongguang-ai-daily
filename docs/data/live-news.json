@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-11-30T05:40:24.277757+00:00",
-    "last_success_at": "2026-11-30T05:40:24.277757+00:00",
+    "attempted_at": "2026-11-30T16:51:39.405902+00:00",
+    "last_success_at": "2026-11-30T16:51:39.405902+00:00",
     "status": "ok",
-    "latest_article_at": "2026-11-30T05:00:00+00:00",
+    "latest_article_at": "2026-11-30T16:17:39+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,13 +11,13 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 8
+        "items": 6
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "id": "nvidia",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 7
+        "items": 9
       },
       {
         "id": "simonwillison",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 1
+        "items": 3
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,157 @@
         "items": 3
       }
     ],
-    "total_articles": 669,
-    "received_items": 30,
+    "total_articles": 677,
+    "received_items": 33,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-b0781d4fb6cfd1395c8e",
+      "date": "2026-12-01",
+      "published_at": "2026-11-30T16:17:39+00:00",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-d8ce1ccdf4ac4fcbf88f",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-a5b261eb143af56bd648",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "meaning": "",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-08fba4038b5b168c1126",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-6852b0c2f6764cdd54ca",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-8bfe8a8976777ecaae72",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T08:52:41+00:00",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "summary": "",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-2535319bc3eee3a8aad1",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T08:37:57+00:00",
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/11/513915.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-e3a567ff8d08241da6cb",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T07:03:30+00:00",
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "summary": "加速布局国产化推理服务新赛道",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-8d9145221ffc47cf2740",
       "date": "2026-11-30",
