@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-11-29T23:06:51.742918+00:00",
-    "last_success_at": "2026-11-29T23:06:51.742918+00:00",
+    "attempted_at": "2026-11-30T04:11:51.847754+00:00",
+    "last_success_at": "2026-11-30T04:11:51.847754+00:00",
     "status": "ok",
     "latest_article_at": "2026-11-29T04:53:48+00:00",
     "sources_ok": 7,
@@ -29,13 +29,13 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 10
+        "items": 9
       },
       {
         "id": "qbitai",
@@ -51,7 +51,7 @@
       }
     ],
     "total_articles": 668,
-    "received_items": 32,
+    "received_items": 30,
     "mode": "rss-source-excerpts"
   },
   "articles": [
