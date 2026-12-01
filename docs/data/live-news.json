@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-01T07:42:44.374635+00:00",
-    "last_success_at": "2026-12-01T07:42:44.374635+00:00",
+    "attempted_at": "2026-12-01T13:38:13.995918+00:00",
+    "last_success_at": "2026-12-01T13:38:13.995918+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-01T03:45:57+00:00",
+    "latest_article_at": "2026-12-01T10:30:08+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 5
+        "items": 3
       },
       {
         "id": "google-ai",
@@ -23,7 +23,7 @@
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 0
+        "items": 6
       },
       {
         "id": "huggingface",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,142 @@
         "items": 3
       }
     ],
-    "total_articles": 686,
-    "received_items": 33,
+    "total_articles": 693,
+    "received_items": 36,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-304abe969b2d5c8359b3",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:30:08+00:00",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-a0301e55837439a5c8d3",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:52+00:00",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar h",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-b84e219ff43e3a585809",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:47+00:00",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial fo",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-fe60ee37811638a261d1",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:31+00:00",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how pla",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-a8722a209a0e9f01b5ea",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:26+00:00",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend ph",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-d180b694f5a096ddccb1",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:08+00:00",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety plat",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-1fe865b94b32dec393be",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware ",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
     {
       "id": "live-b30685681e0f3932d2a4",
       "date": "2026-12-01",
