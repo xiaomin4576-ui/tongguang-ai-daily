@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-02T08:57:02.582010+00:00",
-    "last_success_at": "2026-12-02T08:57:02.582010+00:00",
+    "attempted_at": "2026-12-02T19:39:24.497298+00:00",
+    "last_success_at": "2026-12-02T19:39:24.497298+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-02T06:22:10+00:00",
+    "latest_article_at": "2026-12-02T15:59:23+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "id": "google-ai",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 9
+        "items": 10
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,49 @@
         "items": 3
       }
     ],
-    "total_articles": 704,
-    "received_items": 37,
+    "total_articles": 707,
+    "received_items": 39,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-b63be8ae138dbd99f726",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-8d911eb36001a8ea18e1",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-4bcb50a4fcf73948fa2a",
       "date": "2026-12-02",
@@ -106,6 +144,25 @@
       "is_tier0": false,
       "companies": [
         "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-02aec8b53abe4b2322f6",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "meaning": "",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
