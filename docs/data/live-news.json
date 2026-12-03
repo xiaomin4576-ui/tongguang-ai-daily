@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-02T19:39:24.497298+00:00",
-    "last_success_at": "2026-12-02T19:39:24.497298+00:00",
+    "attempted_at": "2026-12-03T13:19:40.625053+00:00",
+    "last_success_at": "2026-12-03T13:19:40.625053+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-02T15:59:23+00:00",
+    "latest_article_at": "2026-12-03T05:06:41+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 5
+        "items": 11
       },
       {
         "id": "google-ai",
@@ -50,11 +50,85 @@
         "items": 3
       }
     ],
-    "total_articles": 707,
-    "received_items": 39,
+    "total_articles": 717,
+    "received_items": 45,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-992686e9c7cda3b9c947",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T05:06:41+00:00",
+      "title": "Quoting Matthew Prince",
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-cbe7fe7c43bf2c4248c7",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-b29cd02dde08de0185eb",
+      "date": "2026-12-03",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "meaning": "",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-cb268dfcb2ffdabc133d",
+      "date": "2026-12-03",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-b63be8ae138dbd99f726",
       "date": "2026-12-02",
@@ -91,6 +165,45 @@
       "is_tier0": false,
       "companies": [
         "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-516a7411a800cf2b8e44",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T09:03:48+00:00",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "summary": "一次性看懂中国人工智能的全貌",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/514512.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-5bd1befd09e03063d77c",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "meaning": "",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Microsoft"
       ]
     },
     {
@@ -147,6 +260,25 @@
       ]
     },
     {
+      "id": "live-1e64b36b869d8d72f4a2",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "meaning": "",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "id": "live-02aec8b53abe4b2322f6",
       "date": "2026-12-02",
       "published_at": "2026-12-02T00:00:00+00:00",
@@ -163,6 +295,63 @@
       "is_tier0": false,
       "companies": [
         "OpenAI"
+      ]
+    },
+    {
+      "id": "live-29451cfad35c65c6713a",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-b0b0d8a03e09294cc39e",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-8fe571ad384ef01f083e",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
       ]
     },
     {
