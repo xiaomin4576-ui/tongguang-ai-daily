@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-03T13:19:40.625053+00:00",
-    "last_success_at": "2026-12-03T13:19:40.625053+00:00",
+    "attempted_at": "2026-12-03T23:13:38.484115+00:00",
+    "last_success_at": "2026-12-03T23:13:38.484115+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-03T05:06:41+00:00",
+    "latest_article_at": "2026-12-03T22:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,31 +11,31 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 11
+        "items": 14
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 2
+        "items": 5
       },
       {
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 9
+        "items": 10
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 10
+        "items": 11
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 7
+        "items": 6
       },
       {
         "id": "qbitai",
@@ -47,14 +47,200 @@
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 3
+        "items": 5
       }
     ],
-    "total_articles": 717,
-    "received_items": 45,
+    "total_articles": 728,
+    "received_items": 54,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-12d55e7e931a1f396931",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T22:00:00+00:00",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "meaning": "",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT AI 研究新闻",
+      "source_id": "mit-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-5d9050077246ddf66dec",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T21:35:00+00:00",
+      "title": "Seeing the future with enterprise AI",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+      "meaning": "",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "source": "MIT AI 研究新闻",
+      "source_id": "mit-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-75e5dd0c4a7c72c11966",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-d6b6a32a1b442e60a7d2",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-01df601e34740c0609b7",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T16:00:33+00:00",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, s",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-c86dc9c84cf7f4909bc1",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-4cb875fa8c036c79f5f0",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-3a538bff38163b686dee",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-945434b71ed25cba0649",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "meaning": "",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-3e66faa090f5761e701a",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-992686e9c7cda3b9c947",
       "date": "2026-12-03",
@@ -1028,6 +1214,25 @@
       "is_top5": false,
       "is_tier0": false,
       "companies": []
+    },
+    {
+      "id": "live-edaed740a369273314dc",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
     },
     {
       "id": "live-bedee2e9acb0a56aa261",
