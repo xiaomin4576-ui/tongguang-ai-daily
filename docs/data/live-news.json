@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-04T12:27:20.205383+00:00",
-    "last_success_at": "2026-12-04T12:27:20.205383+00:00",
+    "attempted_at": "2026-12-04T19:42:11.263493+00:00",
+    "last_success_at": "2026-12-04T19:42:11.263493+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-04T08:56:51+00:00",
+    "latest_article_at": "2026-12-04T18:48:52+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 14
+        "items": 15
       },
       {
         "id": "google-ai",
@@ -29,19 +29,19 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 11
+        "items": 12
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,68 @@
         "items": 5
       }
     ],
-    "total_articles": 733,
-    "received_items": 54,
+    "total_articles": 736,
+    "received_items": 56,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-3b30c8abc8c2eb383ad9",
+      "date": "2026-12-05",
+      "published_at": "2026-12-04T18:48:52+00:00",
+      "title": "November sponsors-only newsletter",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-7dd96501f27b5a89d487",
+      "date": "2026-12-05",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "meaning": "",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-4d233fcb8e8623e42c81",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-6302cdcff7f902f9d069",
       "date": "2026-12-04",
