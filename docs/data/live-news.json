@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-03T23:13:38.484115+00:00",
-    "last_success_at": "2026-12-03T23:13:38.484115+00:00",
+    "attempted_at": "2026-12-04T09:09:23.357408+00:00",
+    "last_success_at": "2026-12-04T09:09:23.357408+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-03T22:00:00+00:00",
+    "latest_article_at": "2026-12-04T03:57:24+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -23,7 +23,7 @@
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 10
+        "items": 9
       },
       {
         "id": "huggingface",
@@ -35,13 +35,13 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,64 @@
         "items": 5
       }
     ],
-    "total_articles": 728,
-    "received_items": 54,
+    "total_articles": 732,
+    "received_items": 53,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-df791f5568cdf12ae0f0",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T03:57:24+00:00",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-10476ed510f2676f53d9",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T03:23:36+00:00",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "summary": "许华哲创业最新交卷",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-5eca8860eaebf67e9975",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-12d55e7e931a1f396931",
       "date": "2026-12-04",
@@ -82,6 +135,23 @@
       "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
       "source": "MIT AI 研究新闻",
       "source_id": "mit-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-6244588b32d4dc9c3d5d",
+      "date": "2026-12-04",
+      "published_at": "2026-12-03T19:04:57+00:00",
+      "title": "datasette-graphql 3.1a0",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
       "automated": true,
       "dimension": "📰 自动快讯",
       "quality_score": null,
@@ -132,7 +202,7 @@
       "date": "2026-12-04",
       "published_at": "2026-12-03T16:00:33+00:00",
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, s",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, g",
       "meaning": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source": "NVIDIA 官方",
