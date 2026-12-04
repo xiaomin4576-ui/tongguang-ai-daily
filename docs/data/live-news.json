@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-04T09:09:23.357408+00:00",
-    "last_success_at": "2026-12-04T09:09:23.357408+00:00",
+    "attempted_at": "2026-12-04T12:27:20.205383+00:00",
+    "last_success_at": "2026-12-04T12:27:20.205383+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-04T03:57:24+00:00",
+    "latest_article_at": "2026-12-04T08:56:51+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,28 @@
         "items": 5
       }
     ],
-    "total_articles": 732,
-    "received_items": 53,
+    "total_articles": 733,
+    "received_items": 54,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-6302cdcff7f902f9d069",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T08:56:51+00:00",
+      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+      "summary": "终于放大招了",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/515034.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-df791f5568cdf12ae0f0",
       "date": "2026-12-04",
