@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-05T05:38:14.908229+00:00",
-    "last_success_at": "2026-12-05T05:38:14.908229+00:00",
+    "attempted_at": "2026-12-05T14:17:55.013705+00:00",
+    "last_success_at": "2026-12-05T14:17:55.013705+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-04T23:54:46+00:00",
+    "latest_article_at": "2026-12-05T09:19:34+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -50,11 +50,45 @@
         "items": 5
       }
     ],
-    "total_articles": 738,
+    "total_articles": 740,
     "received_items": 56,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-6c4f043797f3432fb7b8",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T09:19:34+00:00",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-3e737e601bcf6ef3ed64",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T05:13:53+00:00",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-c973dd454d97bfb1bc20",
       "date": "2026-12-05",
