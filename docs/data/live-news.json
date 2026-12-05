@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-04T19:42:11.263493+00:00",
-    "last_success_at": "2026-12-04T19:42:11.263493+00:00",
+    "attempted_at": "2026-12-05T04:18:27.314668+00:00",
+    "last_success_at": "2026-12-05T04:18:27.314668+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-04T18:48:52+00:00",
+    "latest_article_at": "2026-12-04T23:54:46+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 15
+        "items": 16
       },
       {
         "id": "google-ai",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 12
+        "items": 11
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,28 @@
         "items": 5
       }
     ],
-    "total_articles": 736,
+    "total_articles": 738,
     "received_items": 56,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-c973dd454d97bfb1bc20",
+      "date": "2026-12-05",
+      "published_at": "2026-12-04T23:54:46+00:00",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty o",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-3b30c8abc8c2eb383ad9",
       "date": "2026-12-05",
@@ -180,6 +197,25 @@
       "is_tier0": false,
       "companies": [
         "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-d5586bff1aad9fb6a4c5",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
