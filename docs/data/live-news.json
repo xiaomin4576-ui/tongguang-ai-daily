@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-05T14:17:55.013705+00:00",
-    "last_success_at": "2026-12-05T14:17:55.013705+00:00",
+    "attempted_at": "2026-12-05T23:13:11.288114+00:00",
+    "last_success_at": "2026-12-05T23:13:11.288114+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-05T09:19:34+00:00",
+    "latest_article_at": "2026-12-05T18:13:53+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 16
+        "items": 17
       },
       {
         "id": "google-ai",
@@ -50,11 +50,31 @@
         "items": 5
       }
     ],
-    "total_articles": 740,
-    "received_items": 56,
+    "total_articles": 742,
+    "received_items": 57,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-eabf53011189aa8c5560",
+      "date": "2026-12-06",
+      "published_at": "2026-12-05T18:13:53+00:00",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-6c4f043797f3432fb7b8",
       "date": "2026-12-05",
@@ -71,6 +91,26 @@
       "is_top5": false,
       "is_tier0": false,
       "companies": []
+    },
+    {
+      "id": "live-4f74d0be62886077cb1d",
+      "date": "2026-12-05",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "meaning": "",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ]
     },
     {
       "id": "live-3e737e601bcf6ef3ed64",
@@ -589,7 +629,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02T08:00:00+00:00",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "meaning": "",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI 官方",
@@ -603,7 +643,8 @@
         "OpenAI",
         "Anthropic",
         "Google",
-        "Microsoft"
+        "Microsoft",
+        "Meta"
       ]
     },
     {
