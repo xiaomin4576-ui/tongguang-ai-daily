@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-05T23:13:11.288114+00:00",
-    "last_success_at": "2026-12-05T23:13:11.288114+00:00",
+    "attempted_at": "2026-12-06T03:55:28.580037+00:00",
+    "last_success_at": "2026-12-06T03:55:28.580037+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-05T18:13:53+00:00",
+    "latest_article_at": "2026-12-05T23:57:34+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 8
+        "items": 10
       },
       {
         "id": "qbitai",
@@ -50,11 +50,45 @@
         "items": 5
       }
     ],
-    "total_articles": 742,
-    "received_items": 57,
+    "total_articles": 744,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-457c231f24523e069138",
+      "date": "2026-12-06",
+      "published_at": "2026-12-05T23:57:34+00:00",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-28dabc43588392fb680b",
+      "date": "2026-12-06",
+      "published_at": "2026-12-05T23:12:52+00:00",
+      "title": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-eabf53011189aa8c5560",
       "date": "2026-12-06",
