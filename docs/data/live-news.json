@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-06T14:22:03.375102+00:00",
-    "last_success_at": "2026-12-06T14:22:03.375102+00:00",
+    "attempted_at": "2026-12-06T23:18:59.269151+00:00",
+    "last_success_at": "2026-12-06T23:18:59.269151+00:00",
     "status": "partial",
     "latest_article_at": "2026-12-05T23:57:34+00:00",
     "sources_ok": 6,
@@ -42,7 +42,7 @@
         "name": "量子位",
         "ok": false,
         "items": 0,
-        "error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+        "error": "URLError: <urlopen error timed out>"
       },
       {
         "id": "mit-ai",
@@ -60,8 +60,8 @@
       "id": "live-457c231f24523e069138",
       "date": "2026-12-06",
       "published_at": "2026-12-05T23:57:34+00:00",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
       "meaning": "",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
