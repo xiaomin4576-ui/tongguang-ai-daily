@@ -1,10 +1,10 @@
 {
   "meta": {
-    "attempted_at": "2026-12-06T05:18:07.650482+00:00",
-    "last_success_at": "2026-12-06T05:18:07.650482+00:00",
-    "status": "ok",
+    "attempted_at": "2026-12-06T14:22:03.375102+00:00",
+    "last_success_at": "2026-12-06T14:22:03.375102+00:00",
+    "status": "partial",
     "latest_article_at": "2026-12-05T23:57:34+00:00",
-    "sources_ok": 7,
+    "sources_ok": 6,
     "sources_total": 7,
     "source_checks": [
       {
@@ -40,8 +40,9 @@
       {
         "id": "qbitai",
         "name": "量子位",
-        "ok": true,
-        "items": 2
+        "ok": false,
+        "items": 0,
+        "error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
       },
       {
         "id": "mit-ai",
@@ -51,7 +52,7 @@
       }
     ],
     "total_articles": 744,
-    "received_items": 59,
+    "received_items": 57,
     "mode": "rss-source-excerpts"
   },
   "articles": [
