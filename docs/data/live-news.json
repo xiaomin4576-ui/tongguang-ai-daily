@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-08T09:23:01.153355+00:00",
-    "last_success_at": "2026-12-08T09:23:01.153355+00:00",
+    "attempted_at": "2026-12-08T22:21:35.227775+00:00",
+    "last_success_at": "2026-12-08T22:21:35.227775+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-08T05:59:40+00:00",
+    "latest_article_at": "2026-12-08T20:06:21+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,25 +11,25 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 14
+        "items": 16
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 4
+        "items": 6
       },
       {
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 11
+        "items": 6
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 9
+        "items": 8
       },
       {
         "id": "simonwillison",
@@ -41,20 +41,153 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 4
+        "items": 3
       }
     ],
-    "total_articles": 762,
-    "received_items": 57,
+    "total_articles": 770,
+    "received_items": 53,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-4816f202c85eefc0393d",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-64ff7288212de32d1cd4",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T19:17:25+00:00",
+      "title": "Quoting Anthropic",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-ed1489c8631c87b39cf4",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "meaning": "",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-8930167b62139fb93b1e",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "meaning": "",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-c876d96cc3a8eb732c3c",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "meaning": "",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-f63e5d0156b150804154",
+      "date": "2026-12-09",
+      "published_at": "2026-12-08T16:12:03+00:00",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside ",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-6e720a665ec56d087e1e",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-f49b98fb3eb84ef16388",
       "date": "2026-12-08",
@@ -65,6 +198,25 @@
       "url": "https://www.qbitai.com/2026/12/515954.html",
       "source": "量子位",
       "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-9d9823e93f22dcd61429",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "meaning": "",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
       "automated": true,
       "dimension": "📰 自动快讯",
       "quality_score": null,
