@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-08T05:40:11.560518+00:00",
-    "last_success_at": "2026-12-08T05:40:11.560518+00:00",
+    "attempted_at": "2026-12-08T09:23:01.153355+00:00",
+    "last_success_at": "2026-12-08T09:23:01.153355+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-08T02:58:28+00:00",
+    "latest_article_at": "2026-12-08T05:59:40+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,30 @@
         "items": 4
       }
     ],
-    "total_articles": 760,
-    "received_items": 56,
+    "total_articles": 762,
+    "received_items": 57,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-f49b98fb3eb84ef16388",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T05:59:40+00:00",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "summary": "87美元搓出复杂3D大作",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-820d20f14017b3192a16",
       "date": "2026-12-08",
@@ -88,6 +107,25 @@
       "is_top5": false,
       "is_tier0": false,
       "companies": []
+    },
+    {
+      "id": "live-21baa3a3dd6fd4ff7e59",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
     },
     {
       "id": "live-3c8e42a7c31f40c7728d",
