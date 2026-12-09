@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-08T22:21:35.227775+00:00",
-    "last_success_at": "2026-12-08T22:21:35.227775+00:00",
+    "attempted_at": "2026-12-09T07:39:36.692706+00:00",
+    "last_success_at": "2026-12-09T07:39:36.692706+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-08T20:06:21+00:00",
+    "latest_article_at": "2026-12-09T05:52:48+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 16
+        "items": 12
       },
       {
         "id": "google-ai",
@@ -23,38 +23,89 @@
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 6
+        "items": 4
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 12
+        "items": 13
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 3
+        "items": 4
       }
     ],
-    "total_articles": 770,
-    "received_items": 53,
+    "total_articles": 773,
+    "received_items": 49,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-8a7d1a62092ecfa47e7b",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T05:52:48+00:00",
+      "title": "datasette 1.0a48",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-666323cba61f113a08d2",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "meaning": "",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT AI 研究新闻",
+      "source_id": "mit-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-b509d76c6a48e3b67c1c",
+      "date": "2026-12-09",
+      "published_at": "2026-12-09T02:36:50+00:00",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-4816f202c85eefc0393d",
       "date": "2026-12-09",
