@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-10T12:29:49.796441+00:00",
-    "last_success_at": "2026-12-10T12:29:49.796441+00:00",
+    "attempted_at": "2026-12-10T20:49:07.904632+00:00",
+    "last_success_at": "2026-12-10T20:49:07.904632+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-10T09:18:08+00:00",
+    "latest_article_at": "2026-12-10T19:15:09+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,13 +11,13 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 10
+        "items": 11
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "id": "nvidia",
@@ -29,13 +29,13 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 9
+        "items": 13
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 16
+        "items": 15
       },
       {
         "id": "qbitai",
@@ -50,11 +50,183 @@
         "items": 5
       }
     ],
-    "total_articles": 789,
-    "received_items": 55,
+    "total_articles": 803,
+    "received_items": 60,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-413991a54afca56ae059",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-5beef147a7815df46333",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T17:00:35+00:00",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for explori",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-7ece8811cec0e5df6c6c",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-b2c90614b5e44038f5dc",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-da98d010a0f8efccac11",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "meaning": "",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-2ffb2d4390ec3e1f250c",
+      "date": "2026-12-11",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "A barn in a grass field",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-33270ab39ee3c0db26b8",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-41662e5aecd5b067d63c",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "meaning": "",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-cf030aa2cfc262793e89",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "meaning": "",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-83f53d7fcbd43b0dff8a",
       "date": "2026-12-10",
@@ -91,6 +263,114 @@
       "is_tier0": false,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "id": "live-56186020d9f46488a30f",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T07:10:13+00:00",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-a20f76b865e13ff4d1b4",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T06:13:21+00:00",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-c9e1fcbb1039bf75506d",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T03:56:41+00:00",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-cfa192dac0f252fe3815",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-e139230d88f71be26c8c",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-361e2de483d07cc46886",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
       ]
     },
     {
@@ -3597,25 +3877,6 @@
       "is_tier0": false,
       "companies": [
         "Google"
-      ]
-    },
-    {
-      "id": "live-5beef147a7815df46333",
-      "date": "2026-11-20",
-      "published_at": "2026-11-19T17:00:35+00:00",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for explori",
-      "meaning": "",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA 官方",
-      "source_id": "nvidia",
-      "automated": true,
-      "dimension": "📰 自动快讯",
-      "quality_score": null,
-      "is_top5": false,
-      "is_tier0": false,
-      "companies": [
-        "NVIDIA"
       ]
     },
     {
