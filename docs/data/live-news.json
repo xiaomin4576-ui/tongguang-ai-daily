@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-10T01:28:20.809478+00:00",
-    "last_success_at": "2026-12-10T01:28:20.809478+00:00",
+    "attempted_at": "2026-12-10T12:29:49.796441+00:00",
+    "last_success_at": "2026-12-10T12:29:49.796441+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-09T23:56:27+00:00",
+    "latest_article_at": "2026-12-10T09:18:08+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 12
+        "items": 10
       },
       {
         "id": "google-ai",
@@ -50,11 +50,49 @@
         "items": 5
       }
     ],
-    "total_articles": 787,
-    "received_items": 57,
+    "total_articles": 789,
+    "received_items": 55,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-83f53d7fcbd43b0dff8a",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-636c24a29654ccb3abd1",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T07:35:15+00:00",
+      "title": "Quoting Claude Model 4",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of th",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-bdc4caaf08bc9b9b9f25",
       "date": "2026-12-10",
