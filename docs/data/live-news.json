@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-10T20:49:07.904632+00:00",
-    "last_success_at": "2026-12-10T20:49:07.904632+00:00",
+    "attempted_at": "2026-12-11T12:00:15.813970+00:00",
+    "last_success_at": "2026-12-11T12:00:15.813970+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-10T19:15:09+00:00",
+    "latest_article_at": "2026-12-11T00:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 11
+        "items": 12
       },
       {
         "id": "google-ai",
@@ -47,14 +47,33 @@
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 5
+        "items": 3
       }
     ],
-    "total_articles": 803,
-    "received_items": 60,
+    "total_articles": 806,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-5232e4b68b587092bc7d",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-413991a54afca56ae059",
       "date": "2026-12-11",
@@ -228,6 +247,25 @@
       ]
     },
     {
+      "id": "live-262bf506e3e1dae9622e",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "meaning": "",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
       "id": "live-83f53d7fcbd43b0dff8a",
       "date": "2026-12-10",
       "published_at": "2026-12-10T09:18:08+00:00",
@@ -244,6 +282,25 @@
       "is_tier0": false,
       "companies": [
         "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-4009cd96dd7293702503",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "meaning": "",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
