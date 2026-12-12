@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-11T13:10:46.445410+00:00",
-    "last_success_at": "2026-12-11T13:10:46.445410+00:00",
+    "attempted_at": "2026-12-12T08:44:22.053983+00:00",
+    "last_success_at": "2026-12-12T08:44:22.053983+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-11T00:00:00+00:00",
+    "latest_article_at": "2026-12-11T23:52:35+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 12
+        "items": 13
       },
       {
         "id": "google-ai",
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 15
+        "items": 16
       },
       {
         "id": "qbitai",
@@ -50,11 +50,138 @@
         "items": 3
       }
     ],
-    "total_articles": 806,
-    "received_items": 59,
+    "total_articles": 815,
+    "received_items": 61,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-921bd3f501f17f11b29f",
+      "date": "2026-12-12",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-ba4a52074ba011041080",
+      "date": "2026-12-12",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "title": "GPT-6.3 Astra",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ]
+    },
+    {
+      "id": "live-ceabf40805ab1a5b5cc1",
+      "date": "2026-12-12",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-c530ccf1893932c2fbed",
+      "date": "2026-12-12",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "meaning": "",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-0df5e837f4b11f8eebef",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T08:36:54+00:00",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-67f42c734a7c3a0bf3f9",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T02:50:22+00:00",
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "summary": "接入1.5万插件",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-9844160b93c815355120",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T02:35:21+00:00",
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-5232e4b68b587092bc7d",
       "date": "2026-12-11",
@@ -63,6 +190,44 @@
       "summary": "",
       "meaning": "",
       "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-e81222d1930030d56abf",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-3b891474f1ec041d53fe",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face 官方",
       "source_id": "huggingface",
       "automated": true,
