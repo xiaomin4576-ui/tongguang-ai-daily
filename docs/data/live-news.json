@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-12T13:17:56.257554+00:00",
-    "last_success_at": "2026-12-12T13:17:56.257554+00:00",
+    "attempted_at": "2026-12-13T02:50:12.425399+00:00",
+    "last_success_at": "2026-12-13T02:50:12.425399+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-11T23:52:35+00:00",
+    "latest_article_at": "2026-12-12T23:35:39+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 16
+        "items": 14
       },
       {
         "id": "qbitai",
@@ -50,11 +50,64 @@
         "items": 3
       }
     ],
-    "total_articles": 815,
-    "received_items": 60,
+    "total_articles": 818,
+    "received_items": 58,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-4c67cf659ca71700c4f2",
+      "date": "2026-12-13",
+      "published_at": "2026-12-12T23:35:39+00:00",
+      "title": "datasette-auth-atproto 0.1",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usin",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-468b1eb0ee4ecfdd6fe1",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T04:21:43+00:00",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "机器人必须及时应对变化",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-d4f1d55304ffa98fc7ac",
+      "date": "2026-12-12",
+      "published_at": "2026-12-12T02:40:24+00:00",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "summary": "把自家生态整闭环了…",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-921bd3f501f17f11b29f",
       "date": "2026-12-12",
