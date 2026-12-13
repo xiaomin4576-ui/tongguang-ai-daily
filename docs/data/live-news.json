@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-13T11:10:46.251797+00:00",
-    "last_success_at": "2026-12-13T11:10:46.251797+00:00",
+    "attempted_at": "2026-12-13T19:53:38.558210+00:00",
+    "last_success_at": "2026-12-13T19:53:38.558210+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-12T23:35:39+00:00",
+    "latest_article_at": "2026-12-13T14:35:32+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,64 @@
         "items": 3
       }
     ],
-    "total_articles": 818,
-    "received_items": 58,
+    "total_articles": 821,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-865e280c07e3c320bc9d",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T14:35:32+00:00",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "summary": "量子计算将以“双指数规律”增长",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-95814cb4e4df5fd16ba7",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T06:52:53+00:00",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-2db018a17c1dd2770031",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T03:52:06+00:00",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-4c67cf659ca71700c4f2",
       "date": "2026-12-13",
