@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-13T19:53:38.558210+00:00",
-    "last_success_at": "2026-12-13T19:53:38.558210+00:00",
+    "attempted_at": "2026-12-14T10:41:57.169461+00:00",
+    "last_success_at": "2026-12-14T10:41:57.169461+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-13T14:35:32+00:00",
+    "latest_article_at": "2026-12-13T23:45:15+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 13
+        "items": 12
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,47 @@
         "items": 3
       }
     ],
-    "total_articles": 821,
-    "received_items": 59,
+    "total_articles": 823,
+    "received_items": 58,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-c7705fb4ece042b3e30f",
+      "date": "2026-12-14",
+      "published_at": "2026-12-13T23:45:15+00:00",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a seq",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-e778e8e8502a35e8eaba",
+      "date": "2026-12-14",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-865e280c07e3c320bc9d",
       "date": "2026-12-13",
