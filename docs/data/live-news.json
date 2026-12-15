@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-15T08:37:05.069559+00:00",
-    "last_success_at": "2026-12-15T08:37:05.069559+00:00",
+    "attempted_at": "2026-12-15T17:55:19.845340+00:00",
+    "last_success_at": "2026-12-15T17:55:19.845340+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-14T23:01:10+00:00",
+    "latest_article_at": "2026-12-15T17:30:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,25 +11,25 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 17
+        "items": 19
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 11
+        "items": 14
       },
       {
         "id": "simonwillison",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,216 @@
         "items": 3
       }
     ],
-    "total_articles": 836,
-    "received_items": 57,
+    "total_articles": 847,
+    "received_items": 63,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-d479c9a88cf521215d7c",
+      "date": "2026-12-16",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-b0322f4778df8572a953",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-a83e276b86e03943633c",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-3681d10be0013ba113fe",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-c5aed2515ead2fc7092c",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-d5a662685b1399d8875b",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T11:05:05+00:00",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-4e8d7ac29fe69b03c9dc",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-297804c941d40c1c012f",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "meaning": "",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-fcf3e63993eb9c99d277",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T04:17:01+00:00",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-1e8315f87ebad291c626",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-b8d15c129b8995d54fb4",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-bd333cb29006a72d3f6f",
       "date": "2026-12-15",
