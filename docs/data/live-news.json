@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-14T11:56:52.629957+00:00",
-    "last_success_at": "2026-12-14T11:56:52.629957+00:00",
+    "attempted_at": "2026-12-15T08:37:05.069559+00:00",
+    "last_success_at": "2026-12-15T08:37:05.069559+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-13T23:45:15+00:00",
+    "latest_article_at": "2026-12-14T23:01:10+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,25 +11,25 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 12
+        "items": 17
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 9
+        "items": 8
       },
       {
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 12
+        "items": 11
       },
       {
         "id": "simonwillison",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 4
+        "items": 1
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,254 @@
         "items": 3
       }
     ],
-    "total_articles": 823,
-    "received_items": 58,
+    "total_articles": 836,
+    "received_items": 57,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-bd333cb29006a72d3f6f",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T23:01:10+00:00",
+      "title": "Quoting Sarah Drasner",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge comp",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-b578db562ab9174439cd",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T22:41:58+00:00",
+      "title": "sqlite-utils 4.4",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-227cc7531f91ba329ec0",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T21:49:44+00:00",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-974ad9b2839a5e5f6e74",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "meaning": "",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-db0dc8bb8f4891559202",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "meaning": "",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-07658956d3a447949aaa",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "meaning": "",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-aaecc70a8be937ebe4f7",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "meaning": "",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "source": "MIT AI 研究新闻",
+      "source_id": "mit-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-753f06bdc4db4339fd31",
+      "date": "2026-12-15",
+      "published_at": "2026-12-14T17:00:57+00:00",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real v",
+      "meaning": "",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA 官方",
+      "source_id": "nvidia",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "live-062ab09e0119b326dbd6",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "meaning": "",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-3f3997856a76ca9fa799",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T07:10:12+00:00",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-be7dd943d58146611d41",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-5410625b4f9dcddccce5",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-cf43bdf1328935a67eb6",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-c7705fb4ece042b3e30f",
       "date": "2026-12-14",
