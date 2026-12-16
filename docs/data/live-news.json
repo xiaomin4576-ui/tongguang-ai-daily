@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-16T05:00:25.465580+00:00",
-    "last_success_at": "2026-12-16T05:00:25.465580+00:00",
+    "attempted_at": "2026-12-16T10:47:14.283588+00:00",
+    "last_success_at": "2026-12-16T10:47:14.283588+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-15T23:54:07+00:00",
+    "latest_article_at": "2026-12-16T00:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 16
+        "items": 15
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 2
       }
     ],
-    "total_articles": 854,
-    "received_items": 65,
+    "total_articles": 855,
+    "received_items": 64,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-b9e09e746230010f2793",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-9ffe27ef094a6aa343ef",
       "date": "2026-12-16",
