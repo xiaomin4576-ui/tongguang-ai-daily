@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-16T10:47:14.283588+00:00",
-    "last_success_at": "2026-12-16T10:47:14.283588+00:00",
+    "attempted_at": "2026-12-16T15:56:28.399212+00:00",
+    "last_success_at": "2026-12-16T15:56:28.399212+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-16T00:00:00+00:00",
+    "latest_article_at": "2026-12-16T12:20:44+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 13
+        "items": 15
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,30 @@
         "items": 2
       }
     ],
-    "total_articles": 855,
-    "received_items": 64,
+    "total_articles": 857,
+    "received_items": 66,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-b274f631b75044d1dbb7",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-b9e09e746230010f2793",
       "date": "2026-12-16",
@@ -72,6 +91,25 @@
       "is_tier0": false,
       "companies": [
         "OpenAI"
+      ]
+    },
+    {
+      "id": "live-21f8014500f758da6189",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
       ]
     },
     {
