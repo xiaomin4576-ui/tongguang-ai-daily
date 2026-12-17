@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-16T23:25:43.264626+00:00",
-    "last_success_at": "2026-12-16T23:25:43.264626+00:00",
+    "attempted_at": "2026-12-17T04:15:25.369256+00:00",
+    "last_success_at": "2026-12-17T04:15:25.369256+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-16T22:17:40+00:00",
+    "latest_article_at": "2026-12-16T23:54:15+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 14
+        "items": 11
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,28 @@
         "items": 1
       }
     ],
-    "total_articles": 862,
-    "received_items": 62,
+    "total_articles": 863,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-3c7778c1c260bd4cc414",
+      "date": "2026-12-17",
+      "published_at": "2026-12-16T23:54:15+00:00",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-97b54fc9f57a337351bc",
       "date": "2026-12-17",
