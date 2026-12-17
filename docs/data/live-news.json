@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-17T04:15:25.369256+00:00",
-    "last_success_at": "2026-12-17T04:15:25.369256+00:00",
+    "attempted_at": "2026-12-17T11:38:34.578009+00:00",
+    "last_success_at": "2026-12-17T11:38:34.578009+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-16T23:54:15+00:00",
+    "latest_article_at": "2026-12-17T00:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -29,13 +29,13 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 11
+        "items": 10
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 14
+        "items": 13
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 863,
-    "received_items": 59,
+    "total_articles": 864,
+    "received_items": 57,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-a9e79e8ade0e86345d99",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-3c7778c1c260bd4cc414",
       "date": "2026-12-17",
