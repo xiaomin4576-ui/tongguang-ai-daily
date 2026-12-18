@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-18T11:15:22.803267+00:00",
-    "last_success_at": "2026-12-18T11:15:22.803267+00:00",
+    "attempted_at": "2026-12-18T16:46:41.164415+00:00",
+    "last_success_at": "2026-12-18T16:46:41.164415+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-18T07:10:13+00:00",
+    "latest_article_at": "2026-12-18T08:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 16
+        "items": 17
       },
       {
         "id": "google-ai",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 11
+        "items": 12
       },
       {
         "id": "simonwillison",
@@ -50,11 +50,30 @@
         "items": 2
       }
     ],
-    "total_articles": 882,
-    "received_items": 59,
+    "total_articles": 884,
+    "received_items": 61,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-59a3bc9939b05d6be576",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "meaning": "",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-b08a8c21b977119f13b6",
       "date": "2026-12-18",
@@ -91,6 +110,25 @@
       "is_tier0": false,
       "companies": [
         "NVIDIA",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-69748ed582278ac19b50",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
         "Hugging Face"
       ]
     },
