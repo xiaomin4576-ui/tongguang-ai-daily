@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-18T16:46:41.164415+00:00",
-    "last_success_at": "2026-12-18T16:46:41.164415+00:00",
+    "attempted_at": "2026-12-18T21:07:47.213071+00:00",
+    "last_success_at": "2026-12-18T21:07:47.213071+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-18T08:00:00+00:00",
+    "latest_article_at": "2026-12-18T16:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,13 +11,13 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 17
+        "items": 19
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "id": "nvidia",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,83 @@
         "items": 2
       }
     ],
-    "total_articles": 884,
-    "received_items": 61,
+    "total_articles": 890,
+    "received_items": 63,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-5deaeedc4f145dbf66cd",
+      "date": "2026-12-19",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-88f5bfc0a828ea1a25fb",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "meaning": "",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-48eb9704d67b3868950b",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T09:38:37+00:00",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "summary": "",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-5de56de2333fbd90e9a5",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T09:32:41+00:00",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "summary": "还是算力的问题",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-59a3bc9939b05d6be576",
       "date": "2026-12-18",
@@ -63,6 +135,25 @@
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "meaning": "",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-88243b2551bd3a7bd598",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "meaning": "",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI 官方",
       "source_id": "openai",
       "automated": true,
@@ -130,6 +221,25 @@
       "is_tier0": false,
       "companies": [
         "Hugging Face"
+      ]
+    },
+    {
+      "id": "live-d83a856607b58afde171",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "meaning": "",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
