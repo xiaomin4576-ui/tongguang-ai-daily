@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-18T03:36:09.367476+00:00",
-    "last_success_at": "2026-12-18T03:36:09.367476+00:00",
+    "attempted_at": "2026-12-18T11:15:22.803267+00:00",
+    "last_success_at": "2026-12-18T11:15:22.803267+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-17T22:51:03+00:00",
+    "latest_article_at": "2026-12-18T07:10:13+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 14
+        "items": 15
       },
       {
         "id": "qbitai",
@@ -50,11 +50,50 @@
         "items": 2
       }
     ],
-    "total_articles": 880,
-    "received_items": 58,
+    "total_articles": 882,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-b08a8c21b977119f13b6",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-bfb1dfb3f52ab1a91d7f",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "NVIDIA",
+        "Hugging Face"
+      ]
+    },
     {
       "id": "live-2a314de7e8671607f3d5",
       "date": "2026-12-18",
