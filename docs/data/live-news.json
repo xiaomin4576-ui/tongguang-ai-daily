@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-18T21:07:47.213071+00:00",
-    "last_success_at": "2026-12-18T21:07:47.213071+00:00",
+    "attempted_at": "2026-12-19T02:05:23.190907+00:00",
+    "last_success_at": "2026-12-19T02:05:23.190907+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-18T16:00:00+00:00",
     "sources_ok": 7,
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 19
+        "items": 22
       },
       {
         "id": "google-ai",
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 15
+        "items": 12
       },
       {
         "id": "qbitai",
@@ -50,7 +50,7 @@
         "items": 2
       }
     ],
-    "total_articles": 890,
+    "total_articles": 893,
     "received_items": 63,
     "mode": "rss-source-excerpts"
   },
@@ -231,6 +231,63 @@
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "meaning": "",
       "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-5bd559d3620895a8d14f",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-cafa28babd98a68fd2cb",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "meaning": "",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-30bc467cf00aa22895aa",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "meaning": "",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI 官方",
       "source_id": "openai",
       "automated": true,
