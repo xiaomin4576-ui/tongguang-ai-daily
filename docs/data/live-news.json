@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-19T15:53:01.299163+00:00",
-    "last_success_at": "2026-12-19T15:53:01.299163+00:00",
+    "attempted_at": "2026-12-19T20:14:20.591574+00:00",
+    "last_success_at": "2026-12-19T20:14:20.591574+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-18T16:00:00+00:00",
+    "latest_article_at": "2026-12-19T15:56:44+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 4
+        "items": 2
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,30 @@
         "items": 2
       }
     ],
-    "total_articles": 893,
-    "received_items": 63,
+    "total_articles": 894,
+    "received_items": 61,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-c50fa09f8278247949ab",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19T15:56:44+00:00",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-5deaeedc4f145dbf66cd",
       "date": "2026-12-19",
