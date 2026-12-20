@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-19T20:14:20.591574+00:00",
-    "last_success_at": "2026-12-19T20:14:20.591574+00:00",
+    "attempted_at": "2026-12-20T01:53:06.827172+00:00",
+    "last_success_at": "2026-12-20T01:53:06.827172+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-19T15:56:44+00:00",
+    "latest_article_at": "2026-12-19T23:56:01+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 12
+        "items": 13
       },
       {
         "id": "qbitai",
@@ -50,11 +50,47 @@
         "items": 2
       }
     ],
-    "total_articles": 894,
-    "received_items": 61,
+    "total_articles": 896,
+    "received_items": 62,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-09f4f39bbaa4d32cc99b",
+      "date": "2026-12-20",
+      "published_at": "2026-12-19T23:56:01+00:00",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-c67c8d9b0a496c7d00c2",
+      "date": "2026-12-20",
+      "published_at": "2026-12-19T21:53:24+00:00",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-c50fa09f8278247949ab",
       "date": "2026-12-19",
