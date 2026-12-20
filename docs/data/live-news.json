@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-20T01:53:06.827172+00:00",
-    "last_success_at": "2026-12-20T01:53:06.827172+00:00",
+    "attempted_at": "2026-12-20T03:12:26.431147+00:00",
+    "last_success_at": "2026-12-20T03:12:26.431147+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-19T23:56:01+00:00",
     "sources_ok": 7,
@@ -60,7 +60,7 @@
       "date": "2026-12-20",
       "published_at": "2026-12-19T23:56:01+00:00",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
       "meaning": "",
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "source": "Simon Willison",
