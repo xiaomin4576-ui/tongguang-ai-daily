@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-20T16:06:25.402584+00:00",
-    "last_success_at": "2026-12-20T16:06:25.402584+00:00",
+    "attempted_at": "2026-12-20T20:34:00.766307+00:00",
+    "last_success_at": "2026-12-20T20:34:00.766307+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-19T23:56:01+00:00",
+    "latest_article_at": "2026-12-20T12:53:41+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 5
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,98 @@
         "items": 2
       }
     ],
-    "total_articles": 896,
-    "received_items": 62,
+    "total_articles": 901,
+    "received_items": 65,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-f95c494cabb3a3452555",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T12:53:41+00:00",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "summary": "俄罗斯方块专治顶级AI",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-df3f1c3407cb939021a1",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T09:23:58+00:00",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "summary": "科学大模型正在突破人类感知极限",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-cc478f145964056d4a8d",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T09:19:59+00:00",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "summary": "一方客厅养一方机器人，专治买完吃灰",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-40dbc680574488fd206e",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T07:04:25+00:00",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-2218827a1628241f1831",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T07:02:36+00:00",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-09f4f39bbaa4d32cc99b",
       "date": "2026-12-20",
