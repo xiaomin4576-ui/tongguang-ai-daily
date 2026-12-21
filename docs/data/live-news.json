@@ -1,10 +1,10 @@
 {
   "meta": {
-    "attempted_at": "2026-12-21T02:00:08.552448+00:00",
-    "last_success_at": "2026-12-21T02:00:08.552448+00:00",
-    "status": "partial",
+    "attempted_at": "2026-12-21T03:34:17.474269+00:00",
+    "last_success_at": "2026-12-21T03:34:17.474269+00:00",
+    "status": "ok",
     "latest_article_at": "2026-12-20T12:53:41+00:00",
-    "sources_ok": 6,
+    "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
       {
@@ -28,9 +28,8 @@
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
-        "ok": false,
-        "items": 0,
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
+        "ok": true,
+        "items": 12
       },
       {
         "id": "simonwillison",
@@ -52,7 +51,7 @@
       }
     ],
     "total_articles": 901,
-    "received_items": 48,
+    "received_items": 60,
     "mode": "rss-source-excerpts"
   },
   "articles": [
