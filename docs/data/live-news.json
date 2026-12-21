@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-21T03:34:17.474269+00:00",
-    "last_success_at": "2026-12-21T03:34:17.474269+00:00",
+    "attempted_at": "2026-12-21T12:55:12.150568+00:00",
+    "last_success_at": "2026-12-21T12:55:12.150568+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-20T12:53:41+00:00",
     "sources_ok": 7,
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 19
+        "items": 18
       },
       {
         "id": "google-ai",
@@ -51,7 +51,7 @@
       }
     ],
     "total_articles": 901,
-    "received_items": 60,
+    "received_items": 59,
     "mode": "rss-source-excerpts"
   },
   "articles": [
