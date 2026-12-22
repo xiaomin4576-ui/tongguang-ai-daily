@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-22T12:38:17.648160+00:00",
-    "last_success_at": "2026-12-22T12:38:17.648160+00:00",
+    "attempted_at": "2026-12-22T21:55:39.735812+00:00",
+    "last_success_at": "2026-12-22T21:55:39.735812+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-22T11:40:54+00:00",
+    "latest_article_at": "2026-12-22T19:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,13 +11,13 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 18
+        "items": 19
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 10
+        "items": 6
       },
       {
         "id": "nvidia",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 11
+        "items": 9
       },
       {
         "id": "simonwillison",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,66 @@
         "items": 2
       }
     ],
-    "total_articles": 921,
-    "received_items": 55,
+    "total_articles": 925,
+    "received_items": 51,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-485b3725f878d0a2ea3e",
+      "date": "2026-12-23",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "meaning": "",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "live-91260d76f9b4fa53baf6",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T12:54:47+00:00",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "summary": "",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-bcb138e2775990be6991",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "meaning": "",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-62aa6e81b73a98512060",
       "date": "2026-12-22",
@@ -123,6 +178,25 @@
       "is_tier0": false,
       "companies": [
         "Anthropic"
+      ]
+    },
+    {
+      "id": "live-f0d10c2831494cc6f6ac",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "meaning": "",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI 官方",
+      "source_id": "openai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
