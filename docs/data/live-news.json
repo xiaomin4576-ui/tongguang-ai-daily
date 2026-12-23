@@ -1,10 +1,10 @@
 {
   "meta": {
-    "attempted_at": "2026-12-23T03:18:17.189520+00:00",
-    "last_success_at": "2026-12-23T03:18:17.189520+00:00",
-    "status": "partial",
-    "latest_article_at": "2026-12-22T23:57:20+00:00",
-    "sources_ok": 6,
+    "attempted_at": "2026-12-23T04:24:30.923176+00:00",
+    "last_success_at": "2026-12-23T04:24:30.923176+00:00",
+    "status": "ok",
+    "latest_article_at": "2026-12-23T00:07:51+00:00",
+    "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
       {
@@ -40,9 +40,8 @@
       {
         "id": "qbitai",
         "name": "量子位",
-        "ok": false,
-        "items": 0,
-        "error": "URLError: <urlopen error timed out>"
+        "ok": true,
+        "items": 4
       },
       {
         "id": "mit-ai",
@@ -51,11 +50,30 @@
         "items": 2
       }
     ],
-    "total_articles": 927,
-    "received_items": 44,
+    "total_articles": 928,
+    "received_items": 48,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-36d618c69cd289622a29",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T00:07:51+00:00",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "summary": "“已经一年没手写代码了”",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-eb850db32ab8532e835a",
       "date": "2026-12-23",
