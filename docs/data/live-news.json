@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-23T04:24:30.923176+00:00",
-    "last_success_at": "2026-12-23T04:24:30.923176+00:00",
+    "attempted_at": "2026-12-23T12:15:36.420828+00:00",
+    "last_success_at": "2026-12-23T12:15:36.420828+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-23T00:07:51+00:00",
+    "latest_article_at": "2026-12-23T10:32:35+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,13 +35,13 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 10
+        "items": 11
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,64 @@
         "items": 2
       }
     ],
-    "total_articles": 928,
+    "total_articles": 931,
     "received_items": 48,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-a7b3b58dee710d171ff8",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T10:32:35+00:00",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-772401b2d9abb155e791",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "title": "Quoting Boris Cherny",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-148fd44a5fe879d4a16e",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23T06:35:16+00:00",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-36d618c69cd289622a29",
       "date": "2026-12-23",
