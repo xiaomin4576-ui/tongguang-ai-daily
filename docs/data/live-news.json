@@ -1,17 +1,17 @@
 {
   "meta": {
-    "attempted_at": "2026-12-22T21:55:39.735812+00:00",
-    "last_success_at": "2026-12-22T21:55:39.735812+00:00",
-    "status": "ok",
-    "latest_article_at": "2026-12-22T19:00:00+00:00",
-    "sources_ok": 7,
+    "attempted_at": "2026-12-23T03:18:17.189520+00:00",
+    "last_success_at": "2026-12-23T03:18:17.189520+00:00",
+    "status": "partial",
+    "latest_article_at": "2026-12-22T23:57:20+00:00",
+    "sources_ok": 6,
     "sources_total": 7,
     "source_checks": [
       {
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 19
+        "items": 17
       },
       {
         "id": "google-ai",
@@ -29,19 +29,20 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 9
+        "items": 8
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 11
+        "items": 10
       },
       {
         "id": "qbitai",
         "name": "量子位",
-        "ok": true,
-        "items": 3
+        "ok": false,
+        "items": 0,
+        "error": "URLError: <urlopen error timed out>"
       },
       {
         "id": "mit-ai",
@@ -50,11 +51,49 @@
         "items": 2
       }
     ],
-    "total_articles": 925,
-    "received_items": 51,
+    "total_articles": 927,
+    "received_items": 44,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-eb850db32ab8532e835a",
+      "date": "2026-12-23",
+      "published_at": "2026-12-22T23:57:20+00:00",
+      "title": "datasette-export-database 0.3a3",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-9a919a35cbf83acc3cf4",
+      "date": "2026-12-23",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "title": "llm-anthropic 0.32",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-485b3725f878d0a2ea3e",
       "date": "2026-12-23",
