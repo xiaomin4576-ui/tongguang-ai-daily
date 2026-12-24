@@ -1,35 +1,35 @@
 {
   "meta": {
-    "attempted_at": "2026-12-24T12:23:35.076561+00:00",
-    "last_success_at": "2026-12-24T12:23:35.076561+00:00",
-    "status": "partial",
-    "latest_article_at": "2026-12-23T10:32:35+00:00",
-    "sources_ok": 6,
+    "attempted_at": "2026-12-24T21:57:44.737010+00:00",
+    "last_success_at": "2026-12-24T21:57:44.737010+00:00",
+    "status": "ok",
+    "latest_article_at": "2026-12-24T09:07:01+00:00",
+    "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
       {
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 18
+        "items": 17
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 5
+        "items": 2
       },
       {
         "id": "nvidia",
         "name": "NVIDIA 官方",
         "ok": true,
-        "items": 1
+        "items": 0
       },
       {
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 5
+        "items": 3
       },
       {
         "id": "simonwillison",
@@ -40,22 +40,91 @@
       {
         "id": "qbitai",
         "name": "量子位",
-        "ok": false,
-        "items": 0,
-        "error": "URLError: <urlopen error timed out>"
+        "ok": true,
+        "items": 4
       },
       {
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 2
+        "items": 1
       }
     ],
-    "total_articles": 933,
-    "received_items": 39,
+    "total_articles": 937,
+    "received_items": 35,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-9cddf07a7ee186731aee",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T09:07:01+00:00",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-e32aeafb7689777a30ae",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T07:39:15+00:00",
+      "title": "Claude Code之父自曝已告别命令行",
+      "summary": "95%任务在云端运行",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-93de8f907fd0aabdd7a6",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T06:59:29+00:00",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-1145bfc2dea85ae42fd7",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T04:05:53+00:00",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "summary": "通用AI的工业化改造",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-a7b3b58dee710d171ff8",
       "date": "2026-12-23",
