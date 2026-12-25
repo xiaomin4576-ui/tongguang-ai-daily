@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-25T03:03:07.955136+00:00",
-    "last_success_at": "2026-12-25T03:03:07.955136+00:00",
+    "attempted_at": "2026-12-25T04:11:12.682254+00:00",
+    "last_success_at": "2026-12-25T04:11:12.682254+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-24T09:07:01+00:00",
+    "latest_article_at": "2026-12-25T03:44:33+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -50,11 +50,28 @@
         "items": 1
       }
     ],
-    "total_articles": 937,
+    "total_articles": 938,
     "received_items": 30,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-0428b21985f92ecc7aba",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T03:44:33+00:00",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-9cddf07a7ee186731aee",
       "date": "2026-12-24",
