@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-24T21:57:44.737010+00:00",
-    "last_success_at": "2026-12-24T21:57:44.737010+00:00",
+    "attempted_at": "2026-12-25T03:03:07.955136+00:00",
+    "last_success_at": "2026-12-25T03:03:07.955136+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-24T09:07:01+00:00",
     "sources_ok": 7,
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 17
+        "items": 13
       },
       {
         "id": "google-ai",
@@ -29,7 +29,7 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "simonwillison",
@@ -51,7 +51,7 @@
       }
     ],
     "total_articles": 937,
-    "received_items": 35,
+    "received_items": 30,
     "mode": "rss-source-excerpts"
   },
   "articles": [
