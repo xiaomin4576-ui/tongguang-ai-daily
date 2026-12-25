@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-25T12:09:03.548736+00:00",
-    "last_success_at": "2026-12-25T12:09:03.548736+00:00",
+    "attempted_at": "2026-12-25T21:56:14.624943+00:00",
+    "last_success_at": "2026-12-25T21:56:14.624943+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-25T11:31:54+00:00",
+    "latest_article_at": "2026-12-25T15:45:33+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -17,7 +17,7 @@
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "id": "nvidia",
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 940,
+    "total_articles": 941,
     "received_items": 25,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-249103414a4ff87be269",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "title": "Pelican brass band Christmas carols",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-4bb83deed9165c198c07",
       "date": "2026-12-25",
