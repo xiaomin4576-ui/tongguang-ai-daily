@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-25T04:11:12.682254+00:00",
-    "last_success_at": "2026-12-25T04:11:12.682254+00:00",
+    "attempted_at": "2026-12-25T12:09:03.548736+00:00",
+    "last_success_at": "2026-12-25T12:09:03.548736+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-25T03:44:33+00:00",
+    "latest_article_at": "2026-12-25T11:31:54+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 13
+        "items": 10
       },
       {
         "id": "google-ai",
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 4
+        "items": 2
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,47 @@
         "items": 1
       }
     ],
-    "total_articles": 938,
-    "received_items": 30,
+    "total_articles": 940,
+    "received_items": 25,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-4bb83deed9165c198c07",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , ",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "live-1b0bba24314f2d9a4006",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25T07:33:54+00:00",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary": "",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-0428b21985f92ecc7aba",
       "date": "2026-12-25",
