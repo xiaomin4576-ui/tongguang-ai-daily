@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-25T21:56:14.624943+00:00",
-    "last_success_at": "2026-12-25T21:56:14.624943+00:00",
+    "attempted_at": "2026-12-26T02:57:18.077381+00:00",
+    "last_success_at": "2026-12-26T02:57:18.077381+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-25T15:45:33+00:00",
+    "latest_article_at": "2026-12-26T01:53:26+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 941,
-    "received_items": 25,
+    "total_articles": 942,
+    "received_items": 26,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-078cd90cd4ef71f69b9b",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26T01:53:26+00:00",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-249103414a4ff87be269",
       "date": "2026-12-25",
