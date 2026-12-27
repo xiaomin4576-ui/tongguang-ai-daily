@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2026-12-26T20:49:49.098406+00:00",
-    "last_success_at": "2026-12-26T20:49:49.098406+00:00",
+    "attempted_at": "2026-12-27T02:32:14.693403+00:00",
+    "last_success_at": "2026-12-27T02:32:14.693403+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-26T05:10:47+00:00",
     "sources_ok": 7,
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 10
+        "items": 8
       },
       {
         "id": "qbitai",
@@ -51,7 +51,7 @@
       }
     ],
     "total_articles": 943,
-    "received_items": 26,
+    "received_items": 24,
     "mode": "rss-source-excerpts"
   },
   "articles": [
