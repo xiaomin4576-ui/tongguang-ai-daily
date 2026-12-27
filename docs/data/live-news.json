@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-27T03:50:59.561092+00:00",
-    "last_success_at": "2026-12-27T03:50:59.561092+00:00",
+    "attempted_at": "2026-12-27T11:45:16.044444+00:00",
+    "last_success_at": "2026-12-27T11:45:16.044444+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-26T05:10:47+00:00",
+    "latest_article_at": "2026-12-27T02:20:08+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -41,7 +41,7 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 943,
-    "received_items": 24,
+    "total_articles": 944,
+    "received_items": 23,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-eec11bb0c75d87855002",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T02:20:08+00:00",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "summary": "终极目标是亲手下架Claude Code",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-421042f0916d81e431ed",
       "date": "2026-12-26",
