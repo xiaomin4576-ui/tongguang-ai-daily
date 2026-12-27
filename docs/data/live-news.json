@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-27T11:45:16.044444+00:00",
-    "last_success_at": "2026-12-27T11:45:16.044444+00:00",
+    "attempted_at": "2026-12-27T21:26:22.144313+00:00",
+    "last_success_at": "2026-12-27T21:26:22.144313+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-27T02:20:08+00:00",
+    "latest_article_at": "2026-12-27T11:54:04+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 8
+        "items": 10
       },
       {
         "id": "qbitai",
@@ -50,11 +50,45 @@
         "items": 1
       }
     ],
-    "total_articles": 944,
-    "received_items": 23,
+    "total_articles": 946,
+    "received_items": 25,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-0a8fe079a7b55dc6bffa",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "title": "Endings and Beginnings",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-447b87e5e785ae3e965b",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: th",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-eec11bb0c75d87855002",
       "date": "2026-12-27",
