@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-28T04:16:20.627096+00:00",
-    "last_success_at": "2026-12-28T04:16:20.627096+00:00",
+    "attempted_at": "2026-12-28T14:10:57.148789+00:00",
+    "last_success_at": "2026-12-28T14:10:57.148789+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-27T11:54:04+00:00",
+    "latest_article_at": "2026-12-28T02:58:09+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 8
+        "items": 5
       },
       {
         "id": "google-ai",
@@ -50,11 +50,28 @@
         "items": 1
       }
     ],
-    "total_articles": 946,
-    "received_items": 23,
+    "total_articles": 947,
+    "received_items": 20,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-a7d52a2cc04321f26661",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T02:58:09+00:00",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-0a8fe079a7b55dc6bffa",
       "date": "2026-12-27",
