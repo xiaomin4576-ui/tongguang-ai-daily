@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-28T14:10:57.148789+00:00",
-    "last_success_at": "2026-12-28T14:10:57.148789+00:00",
+    "attempted_at": "2026-12-29T01:04:10.986805+00:00",
+    "last_success_at": "2026-12-29T01:04:10.986805+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-28T02:58:09+00:00",
+    "latest_article_at": "2026-12-28T16:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "id": "google-ai",
@@ -29,13 +29,13 @@
         "id": "huggingface",
         "name": "Hugging Face 官方",
         "ok": true,
-        "items": 2
+        "items": 0
       },
       {
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 10
+        "items": 8
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 947,
-    "received_items": 20,
+    "total_articles": 948,
+    "received_items": 15,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-bb655b0433d72ed23b91",
+      "date": "2026-12-29",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "meaning": "",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
     {
       "id": "live-a7d52a2cc04321f26661",
       "date": "2026-12-28",
