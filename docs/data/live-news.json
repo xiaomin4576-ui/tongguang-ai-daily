@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-29T05:35:16.810821+00:00",
-    "last_success_at": "2026-12-29T05:35:16.810821+00:00",
+    "attempted_at": "2026-12-29T13:28:43.488888+00:00",
+    "last_success_at": "2026-12-29T13:28:43.488888+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-28T16:00:00+00:00",
+    "latest_article_at": "2026-12-29T06:47:36+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "id": "google-ai",
@@ -41,20 +41,54 @@
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 1
+        "items": 3
       },
       {
         "id": "mit-ai",
         "name": "MIT AI 研究新闻",
         "ok": true,
-        "items": 1
+        "items": 0
       }
     ],
-    "total_articles": 948,
+    "total_articles": 951,
     "received_items": 15,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-830fc4ec96a22b104967",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T06:47:36+00:00",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "summary": "国产算力快速适配",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-2d34bc19b1cfd85d90fd",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T03:17:30+00:00",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "summary": "教机器人新本领，只需三步",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-bb655b0433d72ed23b91",
       "date": "2026-12-29",
@@ -73,6 +107,23 @@
       "companies": [
         "Google"
       ]
+    },
+    {
+      "id": "live-e59fc103f624be861a0a",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T09:56:53+00:00",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "summary": "",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
     },
     {
       "id": "live-a7d52a2cc04321f26661",
