@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-29T13:28:43.488888+00:00",
-    "last_success_at": "2026-12-29T13:28:43.488888+00:00",
+    "attempted_at": "2026-12-29T22:41:48.396259+00:00",
+    "last_success_at": "2026-12-29T22:41:48.396259+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-29T06:47:36+00:00",
+    "latest_article_at": "2026-12-29T15:00:00+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,13 +11,13 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "id": "google-ai",
         "name": "Google AI 官方",
         "ok": true,
-        "items": 1
+        "items": 3
       },
       {
         "id": "nvidia",
@@ -50,11 +50,49 @@
         "items": 0
       }
     ],
-    "total_articles": 951,
-    "received_items": 15,
+    "total_articles": 953,
+    "received_items": 16,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-2270658696fa7f50e7b7",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
+    {
+      "id": "live-3a38614c1e110685cf66",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "meaning": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI 官方",
+      "source_id": "google-ai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Google"
+      ]
+    },
     {
       "id": "live-830fc4ec96a22b104967",
       "date": "2026-12-29",
