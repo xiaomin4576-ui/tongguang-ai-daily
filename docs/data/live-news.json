@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-29T22:41:48.396259+00:00",
-    "last_success_at": "2026-12-29T22:41:48.396259+00:00",
+    "attempted_at": "2026-12-30T03:29:45.670660+00:00",
+    "last_success_at": "2026-12-30T03:29:45.670660+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-29T15:00:00+00:00",
+    "latest_article_at": "2026-12-30T01:28:11+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -11,7 +11,7 @@
         "id": "openai",
         "name": "OpenAI 官方",
         "ok": true,
-        "items": 2
+        "items": 0
       },
       {
         "id": "google-ai",
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 0
       }
     ],
-    "total_articles": 953,
-    "received_items": 16,
+    "total_articles": 954,
+    "received_items": 13,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-59c1b16195d77b684e3c",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "title": "Jarvis",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "meaning": "",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
+      ]
+    },
     {
       "id": "live-2270658696fa7f50e7b7",
       "date": "2026-12-29",
