@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2026-12-30T04:34:07.872143+00:00",
-    "last_success_at": "2026-12-30T04:34:07.872143+00:00",
+    "attempted_at": "2026-12-30T12:47:01.651933+00:00",
+    "last_success_at": "2026-12-30T12:47:01.651933+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-30T01:28:11+00:00",
+    "latest_article_at": "2026-12-30T10:13:28+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,13 +35,13 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 7
+        "items": 6
       },
       {
         "id": "qbitai",
         "name": "量子位",
         "ok": true,
-        "items": 3
+        "items": 5
       },
       {
         "id": "mit-ai",
@@ -50,11 +50,45 @@
         "items": 0
       }
     ],
-    "total_articles": 954,
-    "received_items": 13,
+    "total_articles": 958,
+    "received_items": 14,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-aaaac809452ac3565f86",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:13:28+00:00",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-a07c4fc7e4c1ab8f508b",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T07:52:09+00:00",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
     {
       "id": "live-59c1b16195d77b684e3c",
       "date": "2026-12-30",
@@ -110,6 +144,42 @@
       "is_tier0": false,
       "companies": [
         "Google"
+      ]
+    },
+    {
+      "id": "live-99eba0d34fa351d87444",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T09:43:52+00:00",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": []
+    },
+    {
+      "id": "live-bc1cc3e11ef38799b38b",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T07:58:20+00:00",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "meaning": "",
+      "url": "https://www.qbitai.com/2026/12/520043.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "OpenAI"
       ]
     },
     {
