@@ -1,7 +1,7 @@
 {
   "meta": {
-    "attempted_at": "2027-01-01T13:36:45.299665+00:00",
-    "last_success_at": "2027-01-01T13:36:45.299665+00:00",
+    "attempted_at": "2027-01-01T22:42:32.564168+00:00",
+    "last_success_at": "2027-01-01T22:42:32.564168+00:00",
     "status": "ok",
     "latest_article_at": "2026-12-31T16:00:00+00:00",
     "sources_ok": 7,
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "id": "qbitai",
@@ -51,7 +51,7 @@
       }
     ],
     "total_articles": 964,
-    "received_items": 14,
+    "received_items": 13,
     "mode": "rss-source-excerpts"
   },
   "articles": [
@@ -124,6 +124,25 @@
       "companies": []
     },
     {
+      "id": "live-bd9980bea6647d2dc4f8",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "meaning": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face 官方",
+      "source_id": "huggingface",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Hugging Face"
+      ]
+    },
+    {
       "id": "live-739fd312b28ed016a7ea",
       "date": "2026-12-30",
       "published_at": "2026-12-30T12:44:22+00:00",
@@ -193,25 +212,6 @@
       "is_tier0": false,
       "companies": [
         "OpenAI"
-      ]
-    },
-    {
-      "id": "live-bd9980bea6647d2dc4f8",
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "meaning": "",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face 官方",
-      "source_id": "huggingface",
-      "automated": true,
-      "dimension": "📰 自动快讯",
-      "quality_score": null,
-      "is_top5": false,
-      "is_tier0": false,
-      "companies": [
-        "Hugging Face"
       ]
     },
     {
