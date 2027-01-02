@@ -1,9 +1,9 @@
 {
   "meta": {
-    "attempted_at": "2027-01-01T22:42:32.564168+00:00",
-    "last_success_at": "2027-01-01T22:42:32.564168+00:00",
+    "attempted_at": "2027-01-02T03:25:31.058198+00:00",
+    "last_success_at": "2027-01-02T03:25:31.058198+00:00",
     "status": "ok",
-    "latest_article_at": "2026-12-31T16:00:00+00:00",
+    "latest_article_at": "2027-01-01T23:58:18+00:00",
     "sources_ok": 7,
     "sources_total": 7,
     "source_checks": [
@@ -35,7 +35,7 @@
         "id": "simonwillison",
         "name": "Simon Willison",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "id": "qbitai",
@@ -50,11 +50,30 @@
         "items": 1
       }
     ],
-    "total_articles": 964,
-    "received_items": 13,
+    "total_articles": 965,
+    "received_items": 14,
     "mode": "rss-source-excerpts"
   },
   "articles": [
+    {
+      "id": "live-48c651256a39aa02332e",
+      "date": "2027-01-02",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI",
+      "meaning": "",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "automated": true,
+      "dimension": "📰 自动快讯",
+      "quality_score": null,
+      "is_top5": false,
+      "is_tier0": false,
+      "companies": [
+        "Anthropic"
+      ]
+    },
     {
       "id": "live-50dd9c0c8210964bf6e2",
       "date": "2027-01-01",
